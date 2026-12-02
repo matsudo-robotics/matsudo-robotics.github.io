@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>松戸技術革新センター M-TIC｜ロボットの研究開発（千葉県柏市・松戸市）</title>
-<meta name="description" content="松戸技術革新センター（M-TIC）は、千葉県柏市・松戸市を拠点に、ロボットの研究開発を行うNPO法人です。輸送ロボット、走行機構、カメラ認識などの技術レポートを公開しています。">
+<meta name="description" content="松戸技術革新センター（M-TIC）は、千葉県松戸市・柏市でロボットの研究開発を行っているNPO法人です。輸送ロボット、走行機構、カメラ認識などの技術レポートを公開しています。">
 <link rel="canonical" href="https://matsudo-robotics.github.io/">
 <meta property="og:site_name" content="松戸技術革新センター M-TIC">
 <meta property="og:title" content="松戸技術革新センター M-TIC｜ロボットの研究開発（千葉県柏市・松戸市）">
-<meta property="og:description" content="松戸技術革新センター（M-TIC）は、千葉県柏市・松戸市を拠点に、ロボットの研究開発を行うNPO法人です。輸送ロボット、走行機構、カメラ認識などの技術レポートを公開しています。">
+<meta property="og:description" content="松戸技術革新センター（M-TIC）は、千葉県松戸市・柏市でロボットの研究開発を行っているNPO法人です。輸送ロボット、走行機構、カメラ認識などの技術レポートを公開しています。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://matsudo-robotics.github.io/">
 <meta property="og:locale" content="ja_JP">
@@ -43,96 +43,105 @@
     "https://m.youtube.com/@Matsudo-Robotics",
     "https://github.com/matsudo-robotics",
     "https://qiita.com/organizations/matsudorobo-org",
-    "https://www.npo-homepage.go.jp/npoportal/detail/012003187",
-    "https://matsudorobohome.wordpress.com/"
+    "https://www.npo-homepage.go.jp/npoportal/detail/012003187"
   ]
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Yomogi&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="images/kv-1400.jpg">
+<link rel="preload" as="image" href="images/hero/work-loop.jpg">
 <link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
 </head>
 <body>
-<div id="boot" aria-hidden="true">
-  <div class="bootwrap">
-    <p class="bootmsg">ロボットをもっと身近に</p>
-    <div class="track"><img src="images/ctr-run.png" alt=""></div>
-    <p class="bootload">LOADING</p>
-  </div>
-</div>
-<script>
-(function(){
-  var b = document.getElementById('boot');
-  var skip = false;
-  try{ if(sessionStorage.getItem('booted')){ skip = true; } else { sessionStorage.setItem('booted','1'); } }catch(e){}
-  if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches){ skip = true; }
-  if(skip){ b.remove(); return; }
-  setTimeout(function(){ b.classList.add('done'); setTimeout(function(){ b.remove(); }, 450); }, 2000);
-})();
-</script>
-
+<script src="boot.js"></script>
+<a class="skip" href="#main">本文へ移動</a>
 <header>
   <div class="hd">
     <a class="brand" href="index.html"><img src="images/logo-mtic-full.png" alt="NPO法人 松戸技術革新センター M-TIC（Matsudo Technology Innovation Center）" width="750" height="150"></a>
     <div class="hd-util">
-      <a href="https://matsudorobohome.wordpress.com/" target="_blank" rel="noopener">教育・支援サイト</a>
-      <a href="https://matsudorobohome.wordpress.com/matsudo-robot-research-association/" target="_blank" rel="noopener">研究ノート（松ロボ）</a>
-      <a href="contact.html">お問い合わせ</a>
+      <a href="education.html#events">イベント案内</a>
+      <a href="news.html">ニュース</a>
+      <a href="history.html">沿革・出展履歴</a>
+      <a class="ext" href="tools/index.html" target="_blank" rel="noopener">便利ツール<svg class="xi" viewBox="0 0 12 12" aria-hidden="true"><path d="M5 2H2v8h8V7M7.2 2H10v2.8M10 2 5.6 6.4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><small>別タブで開きます</small></a>
     </div>
     <button class="menubtn" aria-expanded="false" aria-controls="mainnav">メニュー</button>
   </div>
   <nav aria-label="主要メニュー" id="mainnav" class="gnav">
     <ul>
-        <li><a href="index.html" aria-current="page"><b>ホーム</b><small>Home</small></a></li>
-        <li><a href="research.html"><b>研究</b><small>Research</small></a></li>
-        <li><a href="products.html"><b>開発品</b><small>Developments</small></a></li>
-        <li><a href="reports.html"><b>レポート</b><small>Reports</small></a></li>
-        <li><a href="news.html"><b>ニュース</b><small>News</small></a></li>
-        <li><a href="tools/"><b>便利ツール</b><small>Web Tools</small></a></li>
-        <li><a href="about.html"><b>概要</b><small>About</small></a></li>
-        <li><a href="contact.html"><b>お問い合わせ</b><small>Contact</small></a></li>
+        <li><a href="index.html" aria-current="page"><b>ホーム</b><small lang="en">Home</small></a></li>
+        <li><a href="products.html"><b>研究開発</b><small lang="en">Research &amp; Development</small></a></li>
+        <li><a href="support.html"><b>ものづくり支援</b><small lang="en">Technical Support</small></a></li>
+        <li><a href="education.html"><b>教育・普及</b><small lang="en">Education</small></a></li>
+        <li><a href="facilities.html"><b>技術・設備</b><small lang="en">Facilities</small></a></li>
+        <li><a href="about.html"><b>法人概要</b><small lang="en">About</small></a></li>
+        <li><a href="contact.html"><b>お問い合わせ</b><small lang="en">Contact</small></a></li>
+    </ul>
+    <ul class="gsub">
+      <li><a href="education.html#events">イベント案内</a></li>
+      <li><a href="news.html">ニュース</a></li>
+      <li><a href="history.html">沿革・出展履歴</a></li>
+      <li><a href="privacy.html">個人情報の取り扱い</a></li>
+      <li><a href="tools/index.html" target="_blank" rel="noopener">便利ツール（別タブで開きます）</a></li>
     </ul>
   </nav>
 </header>
-<main>
-
+<main id="main">
 <section class="kv">
-  <picture>
-    <source media="(max-width:640px)" srcset="images/kv-sp.jpg">
-    <img src="images/kv-1400.jpg" srcset="images/kv-1400.jpg 1400w, images/kv-2400.jpg 2400w" sizes="100vw" alt="緑に囲まれた松戸市の街並み（空撮）" width="2400" height="1050" fetchpriority="high">
-  </picture>
-  <div class="kv-text">
-    <p class="kv-org">NPO法人 松戸技術革新センター <span class="nw">M-TIC</span></p>
-    <h1><b class="nw">ロボットを</b><b class="nw">もっと身近に。</b><span>Research &amp; Development in Robotics</span></h1>
+  <div class="kv-in">
+    <div class="kv-copy">
+      <svg class="pt" viewBox="0 0 300 300" fill="none" stroke="#7FA3E0" aria-hidden="true" focusable="false"><defs><clipPath id="pth"><polygon points="180.0,50.0 283.9,110.0 283.9,230.0 180.0,290.0 76.1,230.0 76.1,110.0"/></clipPath></defs><polygon class="ln" style="--l:722" points="180.0,50.0 283.9,110.0 283.9,230.0 180.0,290.0 76.1,230.0 76.1,110.0" stroke-width="1.2" opacity="0.42"/><polygon class="ln" style="--l:470;--d:.15s" points="180.0,92.0 247.5,131.0 247.5,209.0 180.0,248.0 112.5,209.0 112.5,131.0" opacity="0.26"/><polygon class="ln" style="--l:134;--d:0.30s" points="48.0,52.0 67.1,63.0 67.1,85.0 48.0,96.0 28.9,85.0 28.9,63.0" opacity="0.26"/><polygon class="ln" style="--l:80;--d:0.42s" points="96.0,17.0 107.3,23.5 107.3,36.5 96.0,43.0 84.7,36.5 84.7,23.5" opacity="0.18"/><g class="fd" style="--d:.5s"><circle cx="180" cy="170" r="36" stroke-dasharray="14 4 2 4" opacity="0.4"/><path d="M20 170H300M180 20V300" stroke-width=".8" stroke-dasharray="20 5 3 5" opacity="0.3"/></g><g class="fd" style="--d:.75s"><g clip-path="url(#pth)" opacity="0.2"><line x1="-15.1" y1="144.1" x2="255.1" y2="-11.9"/><line x1="-3.1" y1="164.9" x2="267.1" y2="8.9"/><line x1="8.9" y1="185.6" x2="279.1" y2="29.6"/><line x1="20.9" y1="206.4" x2="291.1" y2="50.4"/><line x1="32.9" y1="227.2" x2="303.1" y2="71.2"/><line x1="44.9" y1="248.0" x2="315.1" y2="92.0"/><line x1="56.9" y1="268.8" x2="327.1" y2="112.8"/><line x1="68.9" y1="289.6" x2="339.1" y2="133.6"/><line x1="80.9" y1="310.4" x2="351.1" y2="154.4"/><line x1="92.9" y1="331.1" x2="363.1" y2="175.1"/><line x1="104.9" y1="351.9" x2="375.1" y2="195.9"/></g></g></svg>
+      <h1><span>ロボットを</span><span>もっと身近に。</span></h1>
+      <p class="kv-en">Research &amp; Development in Robotics</p>
+      <p class="kv-lead">千葉県松戸市・柏市で、ロボットの研究開発を行っているNPO法人です。設計から加工、ソフトウェアまで自分たちで手がけ、試した内容を技術レポートとして公開しています。</p>
+    </div>
+    <div class="kv-media">
+      <video class="kv-video" muted loop playsinline preload="none" tabindex="0" poster="images/hero/work-loop.jpg" data-src="media/work-loop.mp4" width="960" height="540" aria-label="ロボットの紹介（CTR、CWR CAR、root BMR、A1、Eclipse、Mロボ）、切断や切削などの作業風景、松戸市の街並みを順に映す動画。音声なし。押すと止まり、もう一度押すと再生します"></video>
+    </div>
   </div>
-  <small class="credit">© 松戸市</small>
 </section>
 
-<section class="wrap intro">
-  <div class="intro-text">
-    <p>松戸技術革新センター（<span class="nw">M-TIC</span>）は、ロボティクスの研究開発を第一事業とする<span class="nw">NPO法人</span>です。</p>
-    <p>研究の内容は技術レポートとして公開しています。あわせて、ものづくり支援と科学技術教育にも取り組んでいます。</p>
-  </div>
-  <dl class="facts">
-    <dt>名称</dt><dd>NPO法人松戸技術革新センター<span class="nw">M-TIC</span></dd>
-    <dt>設立</dt><dd>2026年5月11日（千葉県認証）</dd>
-    <dt>拠点</dt><dd>千葉県柏市十余二 X-place 2F</dd>
-    <dt>第一事業</dt><dd>ロボットの研究開発</dd>
-  </dl>
+<div class="tband">
+<div class="tblock">
+  <div><b>名称</b>NPO法人松戸技術革新センター<span class="nw">M-TIC</span></div>
+  <div><b>設立</b>2026年5月11日（千葉県認証）</div>
+  <div><b>拠点</b>千葉県柏市十余二 <span class="nw">X-place 2F</span></div>
+  <div><b>事業</b>研究開発／ものづくり支援／<span class="nw">科学技術教育</span></div>
+</div>
+</div>
+
+<section class="wrap">
+  <h2>目的から探す</h2>
+  <nav class="finder" aria-label="目的から探す">
+    <a href="products.html"><b>開発品</b><span><span class="nw">ロボット、</span><wbr><span class="nw">ユニット、</span><wbr><span class="nw">ソフトウェア</span></span></a>
+    <a href="research.html"><b>研究テーマ</b><span><span class="nw">研究の内容と、</span><wbr><span class="nw">いまの段階</span></span></a>
+    <a href="reports.html"><b>レポート</b><span><span class="nw">開発レポート、</span><wbr><span class="nw">技術レポート</span></span></a>
+    <a href="facilities.html"><b>技術・設備</b><span><span class="nw">設備、</span><wbr><span class="nw">扱える材料と加工</span></span></a>
+    <a href="support.html"><b>製作・技術の相談</b><span><span class="nw">3Dプリント、</span><wbr><span class="nw">切削加工、</span><wbr><span class="nw">設計</span></span></a>
+    <a href="education.html#events"><b><span class="nw">イベント・</span><wbr><span class="nw">ワークショップ</span></b><span><span class="nw">開催予定、</span><wbr><span class="nw">出張授業、</span><wbr><span class="nw">これまでの記録</span></span></a>
+    <a href="history.html"><b>沿革・出展履歴</b><span><span class="nw">出展、</span><wbr><span class="nw">受賞、</span><wbr><span class="nw">イベントの年表</span></span></a>
+    <a href="about.html"><b>法人概要</b><span><span class="nw">法人情報、</span><wbr><span class="nw">公開資料、</span><wbr><span class="nw">アクセス</span></span></a>
+  </nav>
 </section>
 
 <section class="wrap">
   <div class="panels">
     <div class="panel">
-      <h2><a href="news.html">お知らせ</a></h2>
+      <h2><a href="education.html#events">イベント案内</a></h2>
       <ul class="news">
-        <li><time>2026-10-25</time><span class="tag">レポート</span><span>開発レポート・技術レポート全11本の改訂版を公開しました。</span></li>
-        <li><time>2026-09-30</time><span class="tag">レポート</span><span>開発レポート「4脚移動装置の試験用実験機『Aldebaran』の開発」を公開しました。</span></li>
-        <li><time>2026-09-28</time><span class="tag">レポート</span><span>開発レポート「減圧成形式 簡易ソーラークッカーの開発」を公開しました。</span></li>
-        </ul>
-      <p class="more"><a href="news.html">お知らせ一覧</a></p>
+        <li><time>2027-01-31</time><span>Matsudo Tech Lab Winter（新松戸市民活動支援コーナー）</span></li>
+      </ul>
+      <p class="more"><a href="education.html#events">イベント案内へ</a></p>
+    </div>
+    <div class="panel">
+      <h2><a href="news.html">ニュース</a></h2>
+      <ul class="news">
+        <li><time>2026-12-02</time><span class="tag">サイト</span><span>「ものづくり支援」「教育・普及」「技術・設備」「沿革・出展履歴」のページを追加しました。</span></li>
+        <li><time>2026-12-02</time><span class="tag">開発</span><span>開発品に「<span class="nw">M-TICAD</span> Professional」と「<span class="nw">M-TIC</span>業務管理アプリ」の紹介動画を掲載しました。</span></li>
+        <li><time>2026-10-26</time><span class="tag">ツール</span><span>便利ツール「設計支援・メカ情報」に、ねじ締結の組立計算（必要長さ・全高・STEP書き出し）、通し穴・ざぐり径、インサートナット下穴の3項目を追加しました。</span></li>
+      </ul>
+      <p class="more"><a href="news.html">ニュース一覧</a></p>
     </div>
     <div class="panel">
       <h2><a href="reports.html">最新のレポート</a></h2>
@@ -141,7 +150,7 @@
         <li><span class="num"><span class="nw">MTIC-DR-2026-007</span></span><a href="reports.html#MTIC-DR-2026-007">減圧成形式 簡易ソーラークッカーの開発</a></li>
         <li><span class="num"><span class="nw">MTIC-DR-2026-003</span></span><a href="reports.html#MTIC-DR-2026-003">カメラ自動運転ソフト「<span class="nw">M-TIC</span> AutoDrive」の開発</a></li>
         <li><span class="num"><span class="nw">MTIC-DR-2026-002</span></span><a href="reports.html#MTIC-DR-2026-002">総合輸送型ロボットCTRの開発</a></li>
-        </ul>
+      </ul>
       <p class="more"><a href="reports.html">レポート一覧</a></p>
     </div>
   </div>
@@ -149,48 +158,62 @@
 
 <section class="wrap">
   <h2>事業</h2>
-  <p class="sec-en">Divisions</p>
-  <div class="pillars">
-    <div class="pillar">
-      <p class="no">第一事業</p>
-      <h3>研究開発</h3>
-      <p>自律移動ロボット・搬送ロボット等の研究と開発。機械・電気・情報を横断した当法人での開発と、技術レポートの公開を行います。</p>
-    </div>
-    <div class="pillar">
-      <p class="no">第二事業</p>
-      <h3>ものづくり支援・地域連携</h3>
-      <p>個人・市民団体のものづくりを造形・切削などの技術で支援します（実費精算）。<a href="https://matsudorobohome.wordpress.com/%e6%8a%80%e8%a1%93%e3%82%82%e3%81%ae%e3%81%a5%e3%81%8f%e3%82%8a%e6%94%af%e6%8f%b4/" target="_blank" rel="noopener">支援の内容を見る</a></p>
-    </div>
-    <div class="pillar">
-      <p class="no">第三事業</p>
-      <h3>科学技術教育・普及</h3>
-      <p>公立中学校への出張授業、ワークショップ、科学技術イベントの開催。<a href="https://matsudorobohome.wordpress.com/%e7%a7%91%e5%ad%a6%e6%8a%80%e8%a1%93%e6%8e%a8%e9%80%b2%e6%b4%bb%e5%8b%95/" target="_blank" rel="noopener">活動の様子を見る</a></p>
-    </div>
+  <div class="biz">
+    <article>
+      <div class="ph"><img src="images/home/research.jpg" alt="配線と基板が見える、開発中のロボットの走行部" loading="lazy"></div>
+      <div class="bd">
+        <p class="no">第一事業</p>
+        <h3>研究開発</h3>
+        <p>輸送ロボット、走行機構、多脚移動、カメラ認識などの研究と開発を行っています。内容は開発レポート・技術レポートとして公開しています。</p>
+        <ul class="links"><li><a href="products.html">開発品</a></li><li><a href="research.html">研究テーマ</a></li><li><a href="reports.html">レポート</a></li></ul>
+      </div>
+    </article>
+    <article>
+      <div class="ph"><img src="images/facilities/sample-board.jpg" alt="3Dプリント、切削、基板などの加工サンプルを並べた展示ボード" loading="lazy"></div>
+      <div class="bd">
+        <p class="no">第二事業</p>
+        <h3>ものづくり支援・地域連携</h3>
+        <p>個人、団体、学校のものづくりを、3Dプリントや切削加工、設計の技術で支援しています。相談は無料、製作は実費でお受けしています。</p>
+        <ul class="links"><li><a href="support.html">ものづくり支援</a></li><li><a href="facilities.html">技術・設備</a></li></ul>
+      </div>
+    </article>
+    <article>
+      <div class="ph"><img src="images/education/mrobo-kits.jpg" alt="ワークショップ用の組み立てキット" loading="lazy"></div>
+      <div class="bd">
+        <p class="no">第三事業</p>
+        <h3>科学技術教育・普及</h3>
+        <p>公立中学校での出張授業、組み立てやはんだ付けのワークショップ、科学技術イベントを行っています。題材のキットも当法人で作っています。</p>
+        <ul class="links"><li><a href="education.html">教育・普及</a></li></ul>
+      </div>
+    </article>
   </div>
 </section>
 
 <section class="wrap">
   <h2>研究テーマ</h2>
-  <p class="sec-en">Research</p>
-  <ul class="themes">
-    <li><b>カメラ認識・自律走行</b><br>カメラだけで床・ライン・物体を認識し、走行と停車を行う技術。<a href="research.html#vision">研究詳細</a></li>
-    <li><b>走行機構・駆動制御</b><br>オムニホイール混成走行機構、インホイール・ステッピングモーター制御。<a href="research.html#drive">研究詳細</a></li>
-    <li><b>多脚移動機構</b><br>4脚実験機 Eclipse / Aldebaran による検証。<a href="research.html#legged">研究詳細</a></li>
-    <li><b>搬送ロボットシステム</b><br>CTRシリーズの自律搬送と運行管理、CANバス通信。<a href="research.html#transport">研究詳細</a></li>
-    <li><b>パフォーマンスロボティクス</b><br>RoboCupJunior OnStage。2027年世界大会を目標。<a href="research.html#onstage">研究詳細</a></li>
-    <li><b>キネティックディスプレイ・インタラクティブ表現</b><br>モーターで作る物理ディスプレイと対話型ロボット。<a href="research.html#kinetic">研究詳細</a></li>
-    <li><b>防災・エネルギー応用技術</b><br>身近な材料で作る防災器具の開発。<a href="research.html#daily">研究詳細</a></li>
-  </ul>
+  <div class="tscroll">
+  <table class="dtable stack themes-t">
+    <tbody>
+    <tr><th scope="row"><a href="research.html#vision">カメラ認識・自律走行</a></th><td>カメラだけで床・ライン・物体を認識し、走行と停車を行う技術</td></tr>
+    <tr><th scope="row"><a href="research.html#drive">走行機構・駆動制御</a></th><td>オムニホイール混成走行機構、インホイールモーターとステッピングモーターの制御</td></tr>
+    <tr><th scope="row"><a href="research.html#legged">多脚移動機構</a></th><td>4脚実験機 Eclipse / Aldebaran による検証</td></tr>
+    <tr><th scope="row"><a href="research.html#transport">搬送ロボットシステム</a></th><td>CTRシリーズの自律搬送と運行管理、CANバス通信</td></tr>
+    <tr><th scope="row"><a href="research.html#onstage">パフォーマンスロボティクス</a></th><td>RoboCupJunior OnStage。2027年世界大会を目標</td></tr>
+    <tr><th scope="row"><a href="research.html#kinetic"><span class="nw">キネティックディスプレイ・</span><wbr><span class="nw">インタラクティブ表現</span></a></th><td>モーターで作る物理ディスプレイと対話型ロボット</td></tr>
+    <tr><th scope="row"><a href="research.html#daily">防災・エネルギー応用技術</a></th><td>身近な材料で作る防災器具の開発</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="go"><a href="research.html">研究のページへ</a></p>
 </section>
 
 <section class="wrap">
   <h2>開発品</h2>
-  <p class="sec-en">Developments</p>
   <div class="products">
     <article class="product">
       <div class="ph"><img src="images/products/ctr.jpg" alt="総合輸送型ロボットCTR" loading="lazy"></div>
       <div class="bd">
-        <p class="model">Model: CTR series <span class="status dev">開発中</span></p>
+        <p class="model">CTR series <span class="status dev">開発中</span></p>
         <h3>総合輸送型ロボット CTR</h3>
         <table class="spec">
           <tr><td>用途</td><td>屋内カーゴの自律搬送</td></tr>
@@ -202,7 +225,7 @@
     <article class="product">
       <div class="ph"><img src="images/products/cwr-car.jpg" alt="汎用作業ロボットCWR CAR" loading="lazy"></div>
       <div class="bd">
-        <p class="model">Model: CWR CAR series <span class="status dev">開発中</span></p>
+        <p class="model">CWR CAR series <span class="status dev">開発中</span></p>
         <h3>汎用作業ロボット CWR CAR</h3>
         <table class="spec">
           <tr><td>用途</td><td>作業支援</td></tr>
@@ -210,48 +233,122 @@
         </table>
       </div>
     </article>
+    <article class="product">
+      <div class="ph"><a href="products.html#mticad-pro"><img src="images/products/mticad-pro.jpg" alt="M-TICAD Professional の画面" loading="lazy"></a></div>
+      <div class="bd">
+        <p class="model"><span class="nw">M-TICAD</span> Professional <span class="status dev">開発中</span></p>
+        <h3>3D CAD・CAM・回路設計アプリ</h3>
+        <table class="spec">
+          <tr><td>用途</td><td>設計から加工データの作成まで</td></tr>
+          <tr><td>動作環境</td><td>Windows</td></tr>
+          <tr><td>動画</td><td><a href="products.html#mticad-pro">紹介動画を見る</a></td></tr>
+        </table>
+      </div>
+    </article>
+    <article class="product">
+      <div class="ph"><a href="products.html#gyomu-app"><img src="images/products/gyomu-app.jpg" alt="M-TIC業務管理アプリの画面" loading="lazy"></a></div>
+      <div class="bd">
+        <p class="model"><span class="nw">M-TIC</span>業務管理アプリ <span class="status">運用中</span></p>
+        <h3>業務管理アプリ</h3>
+        <table class="spec">
+          <tr><td>用途</td><td>タスク、工程、機材、在庫、帳票の管理</td></tr>
+          <tr><td>利用</td><td>当法人の運営で使用</td></tr>
+          <tr><td>動画</td><td><a href="products.html#gyomu-app">紹介動画を見る</a></td></tr>
+        </table>
+      </div>
+    </article>
   </div>
-  <p style="margin-top:20px;font-size:.9rem"><a href="products.html">開発品の一覧へ（ロボット・ユニット・ソフトウェア・試作）</a></p>
+  <p class="go"><a href="products.html">開発品の一覧へ</a></p>
 </section>
 
+<section class="wrap">
+  <h2>出展・受賞</h2>
+  <div class="tscroll">
+  <table class="dtable tl">
+    <tr><td class="d">2026-03-07</td><td class="c"><span class="tag">出展・発表</span></td><td>NT松戸（第2回）に出展し、ミニロボット組み立てのワークショップを開催</td></tr>
+    <tr><td class="d">2026-02-22</td><td class="c"><span class="tag">出展・発表</span></td><td>学生ロボットEXPO 2026 に出展、運営にも参加（23日まで）</td></tr>
+    <tr><td class="d">2025-12-06</td><td class="c"><span class="tag">出展・発表</span></td><td>まつどみらいカイギ2025 で展示とプレゼンテーション</td></tr>
+    <tr><td class="d">2025-08-10</td><td class="c"><span class="tag">出展・発表</span></td><td>学生ロボ・テック文化祭に出展</td></tr>
+    <tr><td class="d">2025-03-30</td><td class="c"><span class="tag aw">受賞</span></td><td>RoboCupJunior Japan Open 2025 OnStage：ブラザー工業株式会社賞</td></tr>
+    <tr><td class="d">2025-03-09</td><td class="c"><span class="tag">出展・発表</span></td><td>NT松戸（第1回）に出展：輸送ロボットCTR</td></tr>
+  </table>
+  </div>
+  <p class="go"><a href="history.html">沿革・出展履歴の一覧へ</a></p>
+</section>
 
+<section class="wrap">
+  <h2>設備</h2>
+  <ul class="strip">
+    <li><figure><img src="images/facilities/p2s.jpg" alt="箱形の3Dプリンター" loading="lazy"><figcaption>3Dプリンター（5台）</figcaption></figure></li>
+    <li><figure><img src="images/facilities/cnc.jpg" alt="CNCフライス盤の主軸" loading="lazy"><figcaption>CNCフライス盤</figcaption></figure></li>
+    <li><figure><img src="images/facilities/chipsaw.jpg" alt="火花を出して金属を切断するチップソー切断機" loading="lazy"><figcaption>チップソー切断機</figcaption></figure></li>
+    <li><figure><img src="images/facilities/pcb.jpg" alt="基板設計ソフトの3D表示画面" loading="lazy"><figcaption>回路・基板の設計</figcaption></figure></li>
+  </ul>
+  <p class="go"><a href="facilities.html">技術・設備のページへ</a></p>
+</section>
 
-<section class="wrap" style="text-align:center">
+<section class="wrap cta-sec">
   <h2>お問い合わせ</h2>
-  <p class="sec-en">Contact</p>
   <p style="max-width:34em;margin:0 auto 24px">お問い合わせはこちらからお願いします。</p>
   <a class="cta" href="contact.html">お問い合わせフォームへ</a>
 </section>
-
 </main>
 
 <footer>
   <div class="footlogos">
-    <img src="images/logo-mtic-full.png" alt="NPO法人松戸技術革新センター M-TIC">
-    <img src="images/logo-matsudorobo.png" alt="松戸ロボット研究会 Matsudo Robotics">
+    <img src="images/logo-mtic-full.png" alt="NPO法人松戸技術革新センター M-TIC" width="750" height="150">
+    <img src="images/logo-matsudorobo.png" alt="松戸ロボット研究会 Matsudo Robotics" width="637" height="158">
   </div>
-  <div class="wrap">
-    <div>© 2026 NPO法人松戸技術革新センター<span class="nw">M-TIC</span></div>
-    <div>
-      <a href="https://x.com/Matsudo_Robo">X</a> ／
-      <a href="https://m.youtube.com/@Matsudo-Robotics">YouTube</a> ／
-      <a href="https://github.com/matsudo-robotics">GitHub</a> ／
-      <a href="https://qiita.com/organizations/matsudorobo-org">Qiita</a> ／
-      <a href="https://matsudorobohome.wordpress.com/matsudo-robot-research-association/" target="_blank" rel="noopener">研究ノート</a>
+  <div class="fmain">
+    <div class="fnav">
+      <div class="forg">
+        <p class="fname">NPO法人松戸技術革新センター<span class="nw">M-TIC</span></p>
+        <p>〒277-0872<br>千葉県柏市十余二164-40 <span class="nw">X-place 2F</span><br>電話 047-345-1815</p>
+      </div>
+      <div class="fcol">
+        <p class="fh">研究開発</p>
+        <ul>
+          <li><a href="products.html">開発品</a></li>
+          <li><a href="research.html">研究テーマ</a></li>
+          <li><a href="reports.html">レポート</a></li>
+          <li><a href="facilities.html">技術・設備</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <p class="fh">事業案内</p>
+        <ul>
+          <li><a href="support.html">ものづくり支援</a></li>
+          <li><a href="education.html">教育・普及</a></li>
+          <li><a href="tools/index.html" target="_blank" rel="noopener">便利ツール（別タブ）</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <p class="fh">法人情報</p>
+        <ul>
+          <li><a href="about.html">法人概要</a></li>
+          <li><a href="history.html">沿革・出展履歴</a></li>
+          <li><a href="about.html#docs">公開資料</a></li>
+          <li><a href="about.html#access">アクセス</a></li>
+          <li><a href="news.html">ニュース</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <p class="fh">お問い合わせ</p>
+        <ul>
+          <li><a href="contact.html">お問い合わせ</a></li>
+          <li><a href="privacy.html">個人情報の取り扱い</a></li>
+        </ul>
+        <p class="fh sp">公式アカウント</p>
+        <ul>
+          <li><a href="https://x.com/Matsudo_Robo" target="_blank" rel="noopener">X</a></li>
+          <li><a href="https://m.youtube.com/@Matsudo-Robotics" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://github.com/matsudo-robotics" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://qiita.com/organizations/matsudorobo-org" target="_blank" rel="noopener">Qiita</a></li>
+        </ul>
+      </div>
     </div>
+    <div class="fbar"><div>© 2026 NPO法人松戸技術革新センター<span class="nw">M-TIC</span></div></div>
   </div>
 </footer>
-<script>
-document.addEventListener('DOMContentLoaded', function(){
-  var btn = document.querySelector('.menubtn');
-  var nav = document.getElementById('mainnav');
-  if(btn && nav){
-    btn.addEventListener('click', function(){
-      var open = nav.classList.toggle('open');
-      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-  }
-});
-</script>
 </body>
 </html>
